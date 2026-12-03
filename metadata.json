@@ -1,0 +1,6 @@
+{
+  "name": "ThaliPulse",
+  "description": "Live mess availability, real-time seat tracking, smart AI meal finder, and handwritten menu scanner for Pune college students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
